@@ -1,0 +1,8 @@
+{
+  "name": "Sky Tonight",
+  "repo": "g2-sky-tonight",
+  "pkg": "com.kayani.skytonight",
+  "category": "Entertainment",
+  "description": "What is up there tonight, for where you are. Five pages: tonight's summary, the Moon and its phase, the five naked-eye planets with best time and direction, visible International Space Station passes for 15 days, and the aurora forecast.\n\nThe sky positions are calculated on your phone. The station orbit comes from CelesTrak and the aurora index from NOAA.\n\nSwipe or tap to change page, double tap to exit. Cloud and buildings are not taken into account.",
+  "tags": "astronomy,moon,planets,ISS,aurora"
+}
